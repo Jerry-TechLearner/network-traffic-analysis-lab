@@ -1,0 +1,44 @@
+Target:
+192.168.10.100
+
+Scanner:
+192.168.10.102
+
+Scan:
+Nmap TCP SYN (-sS)
+
+Result:
+5357/tcp OPEN
+
+Service:
+HTTP / wsdapi
+
+Service detection:
+Microsoft HTTPAPI httpd 2.0
+
+Protocol:
+HTTP
+
+OS identification:
+Windows
+
+Filtered ports:
+999
+
+
+and FROM WIRESHARK
+
+
+Kali 192.168.10.102
+        |
+        | SYN
+        v
+Windows 192.168.10.100:5357
+        |
+        | SYN/ACK
+        v
+Kali
+        |
+        | RST
+        v
+Windows

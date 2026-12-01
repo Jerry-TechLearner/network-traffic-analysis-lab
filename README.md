@@ -193,6 +193,21 @@ Packet capture files are retained locally and excluded from Git tracking through
 - Correlation of network and endpoint evidence.
 - Technical documentation and investigation reporting.
 
+## Screenshots and Visual Evidence
+
+Screenshots documenting the lab deployment, network configuration, testing activities, and traffic investigations are organized by category.
+
+| Folder | Evidence |
+|---|---|
+| `01-Proxmox` | Proxmox VE configuration and virtual machine deployment |
+| `02-pfSense` | Firewall interfaces and network configuration |
+| `03-Windows` | Windows workstation configuration and event investigation |
+| `04-Kali` | Kali Linux configuration and testing activities |
+| `05-Wireshark` | Packet captures and protocol analysis screenshots |
+| `06-Attacks` | Controlled security testing and investigation evidence |
+
+The screenshots provide supporting visual evidence for the corresponding lab reports.
+
 ## Project Objectives
 
 This project was developed to strengthen practical cybersecurity knowledge through hands-on network monitoring and investigation.

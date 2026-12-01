@@ -40,6 +40,12 @@ The environment is hosted on a Proxmox VE virtualization platform.
                  Traffic Analysis
 ```
 
+### Proxmox Virtualization Environment
+
+![Proxmox dashboard showing Kali Linux VM hardware configuration](Screenshots/01-Proxmox/21-CreatingVM(KALI01)-Hardware-tab.png)
+
+*Proxmox VE dashboard displaying the Kali Linux virtual machine hardware configuration.*
+
 ### Lab Components
 
 | Component | Purpose |

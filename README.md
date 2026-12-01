@@ -149,6 +149,28 @@ Investigation included:
 - Encrypted Application Data examination.
 - JA3, JA3S, and JA4 TLS fingerprint observations.
 
+
+### Wireshark Traffic Analysis Evidence
+
+#### DNS Traffic Analysis — Lab 10
+
+![Wireshark DNS baseline traffic](Screenshots/06-Wireshark/12-Lab10-Wireshark-DNS-Baseline.png)
+
+*Wireshark capture showing baseline DNS queries and responses.*
+
+#### HTTP Traffic Analysis — Lab 11
+
+![Wireshark HTTP GET request](Screenshots/06-Wireshark/22-Lab11-Wireshark-HTTP-GET-Request.png)
+
+*HTTP GET request captured and inspected using Wireshark.*
+
+#### HTTPS and TLS Handshake Analysis — Lab 11
+
+![Wireshark TLS handshake](Screenshots/06-Wireshark/26-Lab11-Wireshark-TLS-Handshake.png)
+
+*TLS handshake inspection showing the initial HTTPS connection establishment.*
+
+
 ## Tools and Technologies
 
 - **Proxmox VE:** Virtualization and lab infrastructure.

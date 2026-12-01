@@ -44,7 +44,7 @@ The environment is hosted on a Proxmox VE virtualization platform.
 
 ![Proxmox dashboard showing Kali Linux VM hardware configuration](Screenshots/01-Proxmox/21-CreatingVM(KALI01)-Hardware-tab.png)
 
-*Proxmox VE dashboard displaying the Kali Linux virtual machine hardware configuration.*
+*Proxmox VE dashboard displaying Proxmox dashboard,3 virtual machines that will be used in this lab.*
 
 ### Lab Components
 

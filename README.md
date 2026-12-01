@@ -46,6 +46,14 @@ The environment is hosted on a Proxmox VE virtualization platform.
 
 *Proxmox VE dashboard displaying Proxmox dashboard,3 virtual machines that will be used in this lab.*
 
+
+### pfSense Firewall Configuration
+
+![pfSense LAN interface configuration](Screenshots/02-pfSense/02-LAN-Configured.png)
+
+*pfSense WAN & LAN interface configuration for the isolated network.*
+
+
 ### Lab Components
 
 | Component | Purpose |

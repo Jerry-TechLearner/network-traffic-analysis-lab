@@ -1,5 +1,6 @@
 ﻿
 # Original packet captures - keep private until reviewed
+/PCAP/*
 !/PCAP/README.md
 
 # Temporary files

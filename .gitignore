@@ -1,0 +1,15 @@
+﻿
+# Original packet captures - keep private until reviewed
+!/PCAP/README.md
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+# Sensitive files
+.env
+*.key
+*.pem
+*.p12
+*.pfx

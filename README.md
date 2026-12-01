@@ -175,19 +175,19 @@ Investigation included:
 
 #### Port Scanning and Open-Port Analysis — Lab 8
 
-![Wireshark open port analysis of Windows VM](Screenshots/07-Attacks/06-Wireshark-Open-Port-WindowsVM-Analysis.png)
+![Wireshark open port analysis of Windows VM](Screenshots/06-Attacks/06-Wireshark-Open-Port-WindowsVM-Analysis.png)
 
 *Wireshark analysis of network traffic involving an open port on the Windows lab workstation.*
 
 #### SMB Successful Authentication — Lab 9
 
-![SMB successful authentication](Screenshots/07-Attacks/10-Lab09-SMB-Successful-Authentication.png)
+![SMB successful authentication](Screenshots/06-Attacks/10-Lab09-SMB-Successful-Authentication.png)
 
 *Captured SMB authentication activity showing a successful authentication event.*
 
 #### SMB Authentication Failure — Lab 9
 
-![SMB authentication failure in Wireshark](Screenshots/07-Attacks/14-Lab09-Wireshark-SMB-Authentication-Failure.png)
+![SMB authentication failure in Wireshark](Screenshots/06-Attacks/14-Lab09-Wireshark-SMB-Authentication-Failure.png)
 
 *Wireshark inspection of SMB authentication failure and NTLMSSP exchange.*
 

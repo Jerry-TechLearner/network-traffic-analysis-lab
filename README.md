@@ -172,8 +172,6 @@ network-traffic-analysis-lab/
 │   └── README.md
 │
 ├── Notes/
-│
-└── .gitignore
 ```
 
 The Reports directory contains individual Markdown documentation for the lab exercises. The Screenshots directory is used for visual evidence.

@@ -87,7 +87,7 @@ The project was completed through 11 documented lab exercises.
 | 04 | [Lab 04 – Windows 10 Client Deployment](Reports/Lab-04-Windows-10-Client-Deployment.md) | Windows endpoint deployment and connectivity verification |
 | 05 | [Lab 05 – Kali Linux Deployment and Network Connectivity](Reports/Lab-05-Kali-Linux-Deployment-and-Network-Connectivity.md) | Security testing workstation deployment |
 | 06 | [Lab 06 – Wireshark Fundamentals and First Capture](Reports/Lab-06-Wireshark-Fundamentals-and-First-Capture.md) | Packet capture, display filters, and initial traffic inspection |
-| 07 | [Lab 07 – Deep Packet Analysis](Reports/Lab-07-Deep-Packet-Analysis.md) | Detailed examination of network communication |
+| 07 | [Lab 07 – Deep Packet Analysis](Reports/Lab-07-Packet-Analysis.md) | Detailed examination of network communication |
 | 08 | [Lab 08 – Port Scanning Analysis](Reports/Lab-08-Port-Scanning-Analysis.md) | Nmap scanning behavior and TCP port investigation |
 | 09 | [Lab 09 – SMB Authentication Investigation](Reports/Lab-09-SMB-Authentication-Investigation.md) | SMB authentication analysis and Windows event correlation |
 | 10 | [Lab 10 – DNS Traffic Analysis](Reports/Lab-10-DNS-Traffic-Analysis.md) | DNS records, query patterns, and response analysis |

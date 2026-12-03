@@ -20,9 +20,9 @@ The environment is hosted on a Proxmox VE virtualization platform.
 
 ```text
                   Home / Upstream Network
-                           |
+                         |
                         vmbr0
-                           |
+                         |
                     pfSense Firewall
                      WAN | LAN
                          |
